@@ -1,288 +1,258 @@
-<div align="center">
+\<h1 align="center">
+&#x20; Hey \<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif)" height="30px" width="30px"> I'm Mohamed Hasan M
+\</h1>
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hey there, I'm **Mohamed Hasan M**
+\<p align="center">
+&#x20; \<strong>Java Full-Stack Developer • Software Engineer • Builder\</strong>
+\</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=00E7FF&center=true&vCenter=true&width=900&lines=Java+Full+Stack+Developer;Software+Development+Engineer+(Aspiring);AI+%7C+Cloud+%7C+Open+Source+Enthusiast;Building+Ideas+into+Real+Software;Learning+Every+Single+Day..." />
+\<p align="center">
+&#x20; \<a href="[https://github.com/mohamedhasan-m](https://github.com/mohamedhasan-m)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=mohamedhasan-m&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=mohamedhasan-m\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+&#x20; \</a>
+\</p>
 
-<br>
-
-
-</div>
-
----
-
-# <img src="https://img.icons8.com/color/48/source-code.png" width="30"/> About
-
-```cpp
-#include<iostream>
-#include<vector>
-
-using namespace std;
-
-class Developer{
-
-public:
-
-    string name = "Mohamed Hasan M";
-
-    string role = "Java Full Stack Developer";
-
-    vector<string> skills = {
-
-        "Java",
-
-        "Spring Boot",
-
-        "React",
-
-        "Git",
-
-        "C++"
-
-    };
-
-    void future(){
-
-        cout<<"Never Stop Learning";
-
-    }
-
-};
-
-int main(){
-
-    Developer hasan;
-
-}
-```
-
-</details>
+\<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" alt="Banner" width="100%" />
 
 ---
 
-# <img src="https://img.icons8.com/fluency/48/toolbox.png" width="32"/> Developer Arsenal
+## 👨‍💻 About Me
 
-<div align="center">
+- 🎓 Computer Science & Engineering student
+- 💻 Aspiring **Software Engineer & Java Full-Stack Developer**
+- ☕ Focused on **Java, Spring Boot, REST APIs and Backend Development**
+- ⚛️ Building modern web applications using **React, Next.js and Tailwind CSS**
+- 🧠 Practicing **Data Structures & Algorithms** using C++
+- 🗄️ Working with **MySQL, PostgreSQL and MongoDB**
+- 🚀 Interested in **System Design, Backend Engineering, Cloud & DevOps**
+- 🔨 I enjoy turning ideas into real-world applications
+- 📚 Currently improving **Java, Spring Boot, React, DSA, DBMS, OS, CN and System Design**
+- 🎯 Goal: Become a strong **production-ready Software Engineer**
 
-> **"Every great application starts with the right tools."**
-
-</div>
-
----
-
-## 💻 Programming Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,cpp,c,javascript,typescript"/>
-
-</p>
+> **"Build. Break. Learn. Improve. Repeat."**
 
 ---
 
-## 🎨 Frontend Development
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite"/>
-
-</p>
-
----
-
-## ⚙️ Backend Development
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs"/>
-
-</p>
-
----
-
-## 🗄️ Databases
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres"/>
-
-</p>
-
----
-
-## ☁️ Cloud • DevOps • Deployment
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=vercel,netlify,linux"/>
-
-</p>
-
----
-
-## 🛠️ Tools & IDEs
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,postman"/>
-
-</p>
-
----
-
-<div align="center">
-<img src="https://img.icons8.com/fluency/48/combo-chart.png" width="32"/> Developer Analytics Dashboard
-
-<div align="center">
-
-> ### 📊 *"Measure. Improve. Repeat."*
-
-</div>
-
----
-
-<div align="center">
-
-## 🔥 Contribution Streak
-
-<img src="https://streak-stats.demolab.com?user=mohamedhasan-m&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedhasan-m&theme=tokyo-night&hide_border=true&radius=16"/>
-
-</div>
-
----
-
-# 📅 Developer Timeline
+## 🚀 Current Focus
 
 ```text
-2023
-│
-├── Started Programming
-│
-├── Learned C
-│
-├── Learned C++
-│
-└───────────────────────────────────────►
-
-2024
-│
-├── DSA Journey
-│
-├── Web Development
-│
-├── Java
-│
-└───────────────────────────────────────►
-
-2025
-│
-├── Spring Boot
-│
-├── React
-│
-├── Full Stack Projects
-│
-└───────────────────────────────────────►
-
-2026
-│
-├── Artificial Intelligence
-│
-├── Cloud Computing
-│
-├── Portfolio Development
-│
-└── Open Source Contributions
+Java + Spring Boot
+        ↓
+REST API Development
+        ↓
+MySQL / PostgreSQL
+        ↓
+React + Next.js
+        ↓
+Docker + Cloud
+        ↓
+System Design
+        ↓
+Production-Ready Applications
 ```
 
 ---
 
-# 😂 Developer Joke
+## 🛠️ Tech Stack
 
-<div align="center">
+### ☕ Programming Languages
 
-> **Why do programmers prefer dark mode?**
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg)" alt="C++" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="JavaScript" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" alt="TypeScript" width="48" height="48"/>
+\</p>
 
-Because...
+### 🌐 Frontend
 
-**Light attracts bugs. 🐛**
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg)" alt="HTML5" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)" alt="CSS3" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="JavaScript" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)" alt="React" width="48" height="48"/>
+&#x20; \<img src="[https://cdn.worldvectorlogo.com/logos/nextjs-2.svg](https://cdn.worldvectorlogo.com/logos/nextjs-2.svg)" alt="Next.js" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg](https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg)" alt="Tailwind CSS" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg)" alt="Bootstrap" width="48" height="48"/>
+\</p>
 
-</div>
+### ⚙️ Backend
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg)" alt="Spring" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/springboot/springboot-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/springboot/springboot-original.svg)" alt="Spring Boot" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)" alt="Node.js" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg)" alt="Express.js" width="48" height="48"/>
+\</p>
+
+### 🗄️ Databases
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" alt="MySQL" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" alt="PostgreSQL" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" alt="MongoDB" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)" alt="Redis" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg](https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg)" alt="SQLite" width="48" height="48"/>
+\</p>
+
+### ☁️ DevOps & Cloud
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" alt="Docker" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg](https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg)" alt="AWS" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg](https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg)" alt="Google Cloud" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg](https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg)" alt="Azure" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg](https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg)" alt="Kubernetes" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg](https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg)" alt="Jenkins" width="48" height="48"/>
+\</p>
+
+### 🧰 Tools & Technologies
+
+\<p align="center">
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" alt="Git" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" alt="GitHub" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" alt="Postman" width="48" height="48"/>
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/figma/figma-icon.svg](https://www.vectorlogo.zone/logos/figma/figma-icon.svg)" alt="Figma" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" alt="VS Code" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg)" alt="IntelliJ IDEA" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg)" alt="Maven" width="48" height="48"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg)" alt="Vite" width="48" height="48"/>
+\</p>
+
+---
+
+## 📚 Computer Science
+
+- 🧩 Object-Oriented Programming
+- 🗃️ Database Management Systems
+- 🖥️ Operating Systems
+- 🌐 Computer Networks
+- 🧠 Data Structures & Algorithms
+- 🏗️ System Design
+- 🔌 REST API Design
+- 🔄 Software Development & Git
 
 ---
 
-# 💭 Quote of the Day
+## 🚀 Featured Projects
 
-<div align="center">
+### 📚 Dynamic Learning Platform
 
-> **"First, solve the problem. Then, write the code."**
+**Study Tracker & Mock Interview Web Application**
 
-**— John Johnson**
+A full-stack learning platform designed to help students track learning progress and practice technical interviews.
 
-</div>
-
----
-
-<div align="center">
-
-### 🌍 Connect With Me
-
-<a href="https://www.linkedin.com/in/mohamed-hasan-m-325051362">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:mohamedhasan8403@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://hasan-developer.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="https://leetcode.com/u/mohamedhasan8403/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/profile/mohamedhasan">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks"/>
-</a>
-
-</div>
-
-# ❤️ Support My Journey
-
-If you like my work,
-
-⭐ Star my repositories
-
-🍴 Fork projects
-
-🤝 Connect with me
-
-💬 Share feedback
-
-Every contribution and suggestion helps me grow.
+**Tech:** React • Spring Boot • MySQL
 
 ---
 
-<div align="center">
+### 🧾 Jaws Bill
 
-## 🚀 Thanks for visiting my profile.
+**Grocery Billing & Management Software**
 
-**Happy Coding!**
+A Java-based billing application designed to simplify and modernize manual grocery billing operations.
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3500&pause=1000&color=00E7FF&center=true&vCenter=true&width=700&lines=Code+%E2%80%A2+Learn+%E2%80%A2+Build+%E2%80%A2+Repeat;Never+Stop+Learning;Thanks+for+Visiting+My+Profile!"/>
-
-</div>
+**Tech:** Java • IntelliJ IDEA
 
 ---
+
+### 🚗 AI-EBPL Autonomous Vehicles & Robotics
+
+An AI and robotics-focused project developed as part of an IBM initiative.
+
+**Focus:** Artificial Intelligence • Robotics • Autonomous Systems
+
+---
+
+### 🚌 Real-Time Public Transport Tracking
+
+A Smart India Hackathon project focused on real-time public transportation tracking and passenger information.
+
+**Tech:** Flutter • Dart • Java • Spring Boot • MongoDB • AWS
+
+---
+
+### 💼 Career Navigator
+
+A career guidance platform designed to help students discover suitable career and educational paths.
+
+**Focus:** Web Development • Career Guidance • AI
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=mohamedhasan-m&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/stats?username=mohamedhasan-m\&theme=github-dark\&mode=dark)" alt="Mohamed Hasan M's GitHub Stats" width="49%"/>
+&#x20; \<img src="[https://streak-stats.demolab.com/?user=mohamedhasan-m&theme=nightowl&hide_border=true&cache_seconds=86400](https://streak-stats.demolab.com/?user=mohamedhasan-m\&theme=nightowl\&hide_border=true\&cache_seconds=86400)" alt="Mohamed Hasan M's GitHub Streak" width="49%"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=mohamedhasan-m&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/stack?username=mohamedhasan-m\&theme=github-dark\&mode=dark)" alt="Top Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=mohamedhasan-m&theme=darkhub&no-frame=true&no-bg=true&margin-w=10](https://github-profile-trophy.vercel.app/?username=mohamedhasan-m\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=10)" alt="GitHub Trophies"/>
+\</p>
+
+---
+
+## 📈 GitHub Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=mohamedhasan-m&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=mohamedhasan-m\&theme=github-compact\&hide_border=true)" alt="GitHub Activity Graph" width="95%"/>
+\</p>
+
+---
+
+## 🐍 Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake"/>
+\</p>
+
+---
+
+## 🎯 2027 Goals
+
+```text
+☑ Strengthen Java & Spring Boot
+☑ Build production-ready full-stack applications
+☑ Improve Data Structures & Algorithms
+☑ Master SQL & Database Design
+☑ Learn System Design
+☑ Improve Cloud & DevOps skills
+☑ Contribute to Open Source
+☑ Build and deploy real-world products
+☑ Become a strong Software Engineer
+```
+
+---
+
+## 📫 Connect With Me
+
+\<p align="center">
+
+&#x20; \<a href="[https://github.com/mohamedhasan-m](https://github.com/mohamedhasan-m)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>
+
+&#x20; \<a href="[https://www.linkedin.com/in/mohamed-hasan-m-325051362/](https://www.linkedin.com/in/mohamed-hasan-m-325051362/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>
+
+&#x20; \<a href="mailto\:mohamedhasan8403\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>
+
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>💻 Code with purpose. Build with passion. Keep learning.\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ If you find my projects useful, consider giving them a star!
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Mohamed Hasan M · Software Engineer in the making\</sub>
+\</p>
